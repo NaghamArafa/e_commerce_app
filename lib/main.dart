@@ -1,4 +1,4 @@
-import 'package:ecommerce/ui/di.dart';
+import 'package:ecommerce/di.dart';
 import 'package:flutter/material.dart';
 
 void main() {
